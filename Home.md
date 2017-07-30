@@ -1,6 +1,6 @@
-#Diário de bordo
+# Diário de bordo
 
-##30 de julho de 2017
+## 30 de julho de 2017
 A ideia era encontrar no Müller alguma forma de avaliar um algoritmo de reconhecimento de acordes (o que descobri que está na seção **5.2.2**) e implementá-la. O problema é que isso depende de uma base de dados de acordes anotados.
 
 Havia encontrado uma BD que seria útil no site [Isophonics](http://www.isophonics.net). Entrando no site hoje, estava fora do ar (não sei como lidar).

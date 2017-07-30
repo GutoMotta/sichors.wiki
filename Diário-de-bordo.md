@@ -1,1 +1,0 @@
-Esse será o diário de bordo.

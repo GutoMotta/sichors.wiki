@@ -7,6 +7,8 @@ Sobre a chamada, é oferecida uma base de dados para treinamento, com mais de 30
 
 Para avaliação, usarão a Hansen's Dataset, com 9 músicas populares e anotações de alinhamento a nível de palavras. Além do áudio polifônico, têm também o áudio acapella. Não tenho acesso a essa base :(
 
+Aproveitei pra avançar na avaliação do reconhecimento de acordes. Estou salvando os arquivos com o resultado do reconhecimento. Falta fazer um script pra comparar o ground truth com eles.
+
 ## 30 de julho de 2017
 Estou lendo os templates dos acordes de um arquivo de configuração **.yml**. Também trabalhei no sentido de avançar com a questão de avaliação.
 

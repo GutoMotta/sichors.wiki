@@ -9,6 +9,10 @@ Para avaliação, usarão a Hansen's Dataset, com 9 músicas populares e anotaç
 
 Aproveitei pra avançar na avaliação do reconhecimento de acordes. Estou salvando os arquivos com o resultado do reconhecimento. Falta fazer um script pra comparar o ground truth com eles.
 
+Pra abrir MP3 no Librosa, precisei fazer essa instalação:
+
+`sudo apt-get install libav-tools`
+
 ## 30 de julho de 2017
 Estou lendo os templates dos acordes de um arquivo de configuração **.yml**. Também trabalhei no sentido de avançar com a questão de avaliação.
 

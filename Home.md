@@ -1,6 +1,15 @@
 # Diário de bordo
 
+## 13 de agosto de 2017
+Hoje vi um pouco sobre Lyrics-to-audio alignment. O Marcelo me mandou [a chamada do MIREX para esse tema](http://www.music-ir.org/mirex/wiki/2017:Automatic_Lyrics-to-Audio_Alignment), além de [uma tese](http://mtg.upf.edu/node/3751) bastante recente sobre o assunto.
+
+Sobre a chamada, é oferecida uma base de dados para treinamento, com mais de 301 músicas pop coletadas através do app Sing! Karaoke. Porém, não oferecem anotações de alinhamento (o que achei estranho), apenas as letras das músicas. Não parece muito útil.
+
+Para avaliação, usarão a Hansen's Dataset, com 9 músicas populares e anotações de alinhamento a nível de palavras. Além do áudio polifônico, têm também o áudio acapella. Não tenho acesso a essa base :(
+
 ## 30 de julho de 2017
+Estou lendo os templates dos acordes de um arquivo de configuração **.yml**. Também trabalhei no sentido de avançar com a questão de avaliação.
+
 A ideia era encontrar no Müller alguma forma de avaliar um algoritmo de reconhecimento de acordes (o que descobri que está na seção **5.2.2**) e implementá-la. O problema é que isso depende de uma base de dados de acordes anotados.
 
 Havia encontrado uma BD que seria útil no site [Isophonics](http://www.isophonics.net). Entrando no site hoje, estava fora do ar (não sei como lidar).

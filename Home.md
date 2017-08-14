@@ -1,5 +1,14 @@
 # Diário de bordo
 
+## 14 de agosto de 2017
+Trabalhei na avaliação do reconhecimento.
+
+Para simplificar o problema, estou, neste primeiro momento, assumindo que dois acordes são iguais se possuem as mesmas notas, considerando como equivalentes tons enarmônicos e oitavados (ou seja, `C# == Db` e `C:(2) == C:(9)`).
+
+Consegui fazer um método `chords_match` capaz de reconhecer dois acordes iguais. Porém, esse método considera todas as notas acrescentadas de um determinado shorthand (ver Chris Harte para entender a notação).
+
+Acredito que valeria a pena fazer de um jeito que eu seja capaz de testar a avaliação considerando um set reduzido de acordes (por exemplo, no momento estou gerando apenas tríades maiores e menores - será que consigo considerar mais alguns acordes como iguais a essas tríades? Como, por exemplo `C == C:maj7`).
+
 ## 13 de agosto de 2017
 Hoje vi um pouco sobre Lyrics-to-audio alignment. O Marcelo me mandou [a chamada do MIREX para esse tema](http://www.music-ir.org/mirex/wiki/2017:Automatic_Lyrics-to-Audio_Alignment), além de [uma tese](http://mtg.upf.edu/node/3751) bastante recente sobre o assunto.
 

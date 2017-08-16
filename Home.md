@@ -1,5 +1,14 @@
 # Diário de bordo
 
+## 15 de agosto de 2017
+Ontem coloquei pra rodar o reconhecimento em toda a base do Beatles.
+
+Hoje baixei todos os resultados pra minha máquina e escrevi um script python que avalia o reconhecimento comparando-o com uma Ground Truth Annotation.
+
+Depois, fiz um script em Ruby para rodar o avaliador em todas os resultados. Tem alguns bugs nesse meio de caminho, preciso debuggar. :(
+
+Além disso, depois que conseguir rodar o avaliador na base inteira, preciso fazer uma rotina para analisar os resultados do analisador (tirar médio, desvio padrão etc; talvez plotar num gráfico?).
+
 ## 14 de agosto de 2017
 Trabalhei na avaliação do reconhecimento.
 

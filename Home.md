@@ -1,5 +1,18 @@
 # Diário de bordo
 
+## 17 de agosto de 2017
+Renomeei o nome do projeto para **SiChoRS**: **Si**mple **Cho**rd **R**ecognition **S**ystem.
+
+Fiz uma reestruturação de código. Apenas o extrator de acordes será feito em Python. O avaliador foi refeito em Ruby - não tem porque eu gastar tempo aprendendo tanto Python sendo que já sei Ruby bem.
+
+**ATUALIZAÇÃO**: tinha um porquê. Rodar toda a avaliação no novo sistema demora 17 segundos na minha máquina - talvez em Python fosse mais rápido. Talvez se eu não estivesse usando arquivos YML também fosse mais rápido, mas 17 segundos não é crítico para eu gastar mais tempo nisso.
+
+O mais importante é que: conseguir fazer uma avaliação completa! A média de F-measure foi de **35%**.
+
+Próximo passo é fazer uma rotina pra gerar reconhecimentos automaticamente. Tendo isso, conseguirei gerar novas avaliações de forma automatizada, e poderei testar as mudanças e documentá-las.
+
+Mas antes (e mais importante): tenho que preparar a apresentação técnica para segunda-feira.
+
 ## 15 de agosto de 2017
 Ontem coloquei pra rodar o reconhecimento em toda a base do Beatles.
 
@@ -18,7 +31,7 @@ Consegui fazer um método `chords_match` capaz de reconhecer dois acordes iguais
 
 Acredito que valeria a pena fazer de um jeito que eu seja capaz de testar a avaliação considerando um set reduzido de acordes (por exemplo, no momento estou gerando apenas tríades maiores e menores - será que consigo considerar mais alguns acordes como iguais a essas tríades? Como, por exemplo `C == C:maj7`).
 
-**UPDATE**
+**ATUALIZAÇÃO**
 
 Consegui colocar pra rodar as extrações de acordes num server no Google Cloude Platform. Agora é só esperar e amanhã terei dados pra fazer a avaliação.
 

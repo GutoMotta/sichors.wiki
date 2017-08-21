@@ -1,5 +1,29 @@
 # Diário de bordo
 
+## 21 de agosto de 2017
+Apresentação técnica para o grupo de computação musical sobre o trabalho feito até então.
+
+Vimos que podemos descartar o alinhamento de letra e música, pela proximidade do fim do prazo e gama de possibilidades de avanço no reconhecimento.
+
+Os principais pontos levantados foram:
+- notas mais graves tem mais energia no cromagrama, isso pode ser útil pra identificar notas adicionadas?
+- justificativa de porque a CQT é melhor do que a STFT nessa task
+- falsos negativos talvez tenham a ver com meu frame ser reconhecido sem nenhum acorde
+- usar Boxplot nos gráficos
+
+Pontos a pesquisar:
+- dar uma olhada no trabalho do Marcelo na AUDIOMOSTLY de 2005, fala sobre croma e recohecimento de acordes
+- modelo do "Ter Hard" (não sei o nome certo): fenomenos psicoacústicos
+- classificador ingênuo de Bayes, distribuição gaussiana para cada acorde
+- SciKit: avaliação
+
+Para a monografia:
+- ler monografia do Vitor Samoura e da Shayenne
+
+Próximos passos para melhorar o reconhecimento:
+- avaliação k-fold cross validation
+- enhancement vai corrigir alguns outliers
+
 ## 17 de agosto de 2017
 Renomeei o nome do projeto para **SiChoRS**: **Si**mple **Cho**rd **R**ecognition **S**ystem.
 

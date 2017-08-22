@@ -6,7 +6,7 @@ Apresentação técnica para o grupo de computação musical sobre o trabalho fe
 Vimos que podemos descartar o alinhamento de letra e música, pela proximidade do fim do prazo e gama de possibilidades de avanço no reconhecimento.
 
 Os principais pontos levantados foram:
-- notas mais graves tem mais energia no cromagrama, isso pode ser útil pra identificar notas adicionadas?
+- notas mais graves têm mais energia no cromagrama, isso pode ser útil pra identificar notas adicionadas?
 - justificativa de porque a CQT é melhor do que a STFT nessa task
 - falsos negativos talvez tenham a ver com meu frame ser reconhecido sem nenhum acorde
 - usar Boxplot nos gráficos
@@ -29,7 +29,7 @@ Fiz uma reestruturação de código. Apenas o extrator de acordes será feito em
 
 **ATUALIZAÇÃO**: tinha um porquê. Rodar toda a avaliação no novo sistema demora 17 segundos na minha máquina - talvez em Python fosse mais rápido. Talvez se eu não estivesse usando arquivos YML também fosse mais rápido, mas 17 segundos não é crítico para eu gastar mais tempo nisso.
 
-O mais importante é que: conseguir fazer uma avaliação completa! A média de F-measure foi de **35%**.
+O mais importante é que: conseguir fazer uma avaliação completa! A média de F-measure foi de **35%** (**ATUALIZAÇÃO**: esse número estava errado, corrigi depois).
 
 Próximo passo é fazer uma rotina pra gerar reconhecimentos automaticamente. Tendo isso, conseguirei gerar novas avaliações de forma automatizada, e poderei testar as mudanças e documentá-las.
 
@@ -42,7 +42,7 @@ Hoje baixei todos os resultados pra minha máquina e escrevi um script python qu
 
 Depois, fiz um script em Ruby para rodar o avaliador em todas os resultados. Tem alguns bugs nesse meio de caminho, preciso debuggar. :(
 
-Além disso, depois que conseguir rodar o avaliador na base inteira, preciso fazer uma rotina para analisar os resultados do analisador (tirar médio, desvio padrão etc; talvez plotar num gráfico?).
+Além disso, depois que conseguir rodar o avaliador na base inteira, preciso fazer uma rotina para analisar os resultados do avaliador (tirar média, desvio padrão etc; talvez plotar num gráfico?).
 
 ## 14 de agosto de 2017
 Trabalhei na avaliação do reconhecimento.

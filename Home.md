@@ -13,7 +13,6 @@ Os principais pontos levantados foram:
 
 Pontos a pesquisar:
 - dar uma olhada no trabalho do Marcelo na AUDIOMOSTLY de 2005, fala sobre croma e recohecimento de acordes
-- modelo do "Ter Hard" (não sei o nome certo): fenomenos psicoacústicos
 - classificador ingênuo de Bayes, distribuição gaussiana para cada acorde
 - SciKit: avaliação
 
@@ -22,7 +21,6 @@ Para a monografia:
 
 Próximos passos para melhorar o reconhecimento:
 - avaliação k-fold cross validation
-- enhancement vai corrigir alguns outliers
 
 ## 17 de agosto de 2017
 Renomeei o nome do projeto para **SiChoRS**: **Si**mple **Cho**rd **R**ecognition **S**ystem.

@@ -1,5 +1,3 @@
-# Diário de bordo
-
 ## 21 de agosto de 2017
 Apresentação técnica para o grupo de computação musical sobre o trabalho feito até então.
 
